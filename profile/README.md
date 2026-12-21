@@ -13,3 +13,5 @@ Choose a seed color and Vueance generates light and dark palettes. A field’s f
 - **Server rendering.** Render the page with the visitor’s saved theme so the right colors appear on the first paint.
 
 **Under active development.** We’re building the Vue components first. A Nuxt module is next.
+
+[How to contribute](https://github.com/vueance/.github/blob/main/CONTRIBUTING.md) · Report a bug, suggest a component or prepare a pull request.
