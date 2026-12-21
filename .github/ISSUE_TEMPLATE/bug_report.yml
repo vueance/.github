@@ -1,0 +1,60 @@
+name: Bug report
+description: Report unexpected behavior, a visual defect, or an accessibility issue.
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: Check for an existing report first. Remove private data from code, logs, and screenshots.
+  - type: input
+    id: affected
+    attributes:
+      label: Component or area
+      placeholder: MDialog, MSlider, theme colors, or SSR
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Vueance version or commit
+      description: If this used to work, include the last working version too.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Minimal reproduction
+      description: Paste a small Vue example or link to a demo. If you cannot share code, describe the relevant props, slots, or theme settings.
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Use Tab to focus the button that opens the dialog.
+        2. Press Enter to open it.
+        3. Press Escape to close it.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: What should happen after the last step?
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+      description: What happened instead? Paste any relevant error text or attach a screenshot for visual issues.
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Include only details that affect the issue.
+      placeholder: |
+        Vue version and Nuxt version if used
+        Browser and OS, including versions
+        Rendering mode (client or SSR)
+        Assistive technology, if relevant

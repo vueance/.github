@@ -1,0 +1,34 @@
+name: Feature request
+description: Suggest a component, interaction, or design system improvement.
+title: "[Feature] "
+body:
+  - type: input
+    id: affected
+    attributes:
+      label: Component or area
+      placeholder: MDatePicker, MTextField, typography, or a new component
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem to solve
+      description: What is someone trying to do? Where does the current behavior get in the way?
+      placeholder: People booking a return trip need to compare several dates without losing their departure date.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Proposed behavior
+      description: Walk through one interaction. What would the user see or be able to do?
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Current workaround
+      description: If you have a workaround, what are its limitations?
+  - type: textarea
+    id: examples
+    attributes:
+      label: Example or proposed API
+      description: A short Vue snippet, a sketch, or a public reference can help explain a prop, slot, or event.
